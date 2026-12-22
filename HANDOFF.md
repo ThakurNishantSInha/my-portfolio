@@ -1,22 +1,28 @@
 # Agent handoff
 
-Last updated: 2026-12-20
-Current phase: Discovery and ideation.
+Current phase: Discovery and ideation. Website code has not started.
 
-## Start here
-Read PROJECT_BRIEF.md, then this file. The owner wants a personal portfolio and a private repository containing all code, assets, content, design decisions, and documentation. Ideate with the owner before writing website code. This repository is intended to be sufficient context for a new agent; do not rely on previous chat history.
+## Read first
+Read PROJECT_BRIEF.md and PORTFOLIO_REVIEW.md for the current direction and evidence, then POSITIONING_EXPLORATION.md for the original Gallup interpretation. The owner wants this private repository to contain the code, assets, content, design decisions, and documentation needed to continue without the chat.
+
+## Confirmed direction
+- Nishant is a design student who wants a broad designer identity across disciplines, beyond a UX-specific label.
+- Agreed central line: **I make things that help people see things differently.**
+- Additional principle: create things that fit naturally into the user's environment and respect existing habits, surroundings, and ways of living.
+- He wants to communicate a different way of thinking as well as the ability to make.
+- Continue ideation before writing website code.
+
+The profile and supporting line in PORTFOLIO_REVIEW.md are drafts awaiting response. Do not imply they have been approved. Gallup themes are an internal reflection lens, not proof of design skill.
 
 ## Progress
-- Created private repository https://github.com/ThakurNishantSInha/my-portfolio with default branch main.
-- Added initial README and PROJECT_BRIEF.md; this file records setup and continuation steps.
-- No website code, dependencies, framework, mockups, content inventory, or assets have been added.
-- No deployment, domain, CI, or test suite has been configured.
-- No audience, positioning, projects, design style, navigation, or interaction decisions have been approved.
+Created private repository ThakurNishantSInha/my-portfolio with default branch main. Added initial brief, positioning exploration, and this handoff. Reviewed the existing portfolio at https://bynishant.framer.media/ in the owner's browser after earlier tool-access failures. PORTFOLIO_REVIEW.md now records all seven listed project areas, evidence, limitations, and questions.
+
+Reviewed homepage, About, project index, and six case-study narratives: Unplug, Veda, Trace, What Am I?, DesignUp, and Wipro. Red Bull has only an index description. Embedded films, motion pieces, external Figma files, and full chair pitch remain unreviewed. Do not claim tested outcomes from proposal narratives.
+
+No application code, dependencies, framework, imported assets, mockups, CI, deployment, domain, or tests have been configured. No local checkout or CLI authentication has been established; documentation commits used GitHub's signed-in browser UI.
 
 ## Setup
-Documentation can be read and edited directly on GitHub. No runtime or package installation is required at this stage.
-
-For a local checkout, install Git if needed and authenticate with an account authorized for this private repository, then run:
+Documentation requires no runtime. Edit it directly in GitHub, or authenticate an authorized Git client and run:
 
 ```sh
 git clone https://github.com/ThakurNishantSInha/my-portfolio.git
@@ -24,33 +30,23 @@ cd my-portfolio
 git status
 ```
 
-Use an existing authenticated Git workflow or Git credential manager. Do not put credentials in tracked files. A browser GitHub sign-in does not imply CLI authentication. This initial setup used the signed-in GitHub browser UI; no local clone or CLI authentication was established.
+Browser sign-in does not imply CLI authentication. Use the credential manager or an existing authorized workflow; never track credentials. There are no installation, development, build, or test commands yet. Add exact commands and supported versions once the implementation approach is selected.
 
-There are no install, development server, build, or test commands yet. Add exact supported versions and commands here after the stack is selected and implemented.
-
-## Next conversation
-The owner has not yet answered the first discovery questions:
-1. What do you do, and what kind of work do you want to be known for?
-2. Who is the primary audience: employers, clients, collaborators, admissions teams, or someone else?
-3. What should a visitor understand about you, and what action should they take?
-
-Use those answers to propose a positioning statement and success criteria. Then continue with project selection and content, visual direction, structure, and interactions. Ask manageable rounds of questions rather than requiring the entire brief at once.
+## Immediate next conversation
+Share the project synthesis and ask which project best represents the work Nishant wants to do next. Establish his individual contribution in Unplug, Veda, and Wipro. Audience and desired visitor action are still open.
 
 ## Pending tasks
-- [ ] Confirm identity, purpose, primary audience, and visitor action.
-- [ ] Select projects; capture role, process, outcomes, media, and publication permissions.
-- [ ] Inventory biography, resume, links, contact information, and assets.
-- [ ] Agree on visual references and direction.
-- [ ] Define sitemap, page hierarchy, mobile behavior, and interactions.
-- [ ] Agree on initial launch scope, accessibility and performance expectations, timeline, budget, and maintenance needs.
-- [ ] Review the completed brief with the owner before writing website code.
-- [ ] Select stack and hosting; document implementation and validation plan.
-- [ ] Implement, validate, and document the website once the direction is agreed.
+- [ ] Refine proposed profile with the owner using actual project examples.
+- [ ] Clarify audience, opportunity sought, and primary visitor action.
+- [ ] Gather project process artifacts, individual roles, testing, and outcomes.
+- [ ] Review films, motion work, and chair pitch if needed; do not infer their execution from written summaries.
+- [ ] Resolve Veda year discrepancy: index says 2026, case study says 2025.
+- [ ] Select launch projects; inventory content, media, sources, and publication permissions.
+- [ ] Agree visual direction, sitemap, hierarchy, interactions, and mobile behavior.
+- [ ] Agree accessibility, reduced-motion, performance, timeline, budget, and maintenance expectations.
+- [ ] Review completed brief with the owner, then select stack and hosting before implementation.
 
-## Ongoing handoff practice
-Keep the repository private. Commit meaningful increments of work with corresponding content and documentation updates. Record agreed decisions, their rationale, and open questions in PROJECT_BRIEF.md. Store new assets and content in the repository with source and usage information; document any external asset dependency.
+## Handoff and verification practice
+Keep the repository private. Commit meaningful increments with related content and documentation. Record decisions and rationale, distinguishing proposals from approvals. Keep this handoff current with progress, setup, pending tasks, exact validation results, known issues, and immediate next steps.
 
-Before each handoff, update this file with completed work, exact setup and run instructions, validation results, known issues, pending tasks, and the immediate next step. Distinguish proposals from approved decisions. Do not infer personal information or invent project evidence.
-
-## Validation so far
-Repository creation and Private visibility were verified in the GitHub UI. Documentation-only stage: no application tests apply.
+Repository Private visibility and documentation commits were verified in GitHub. This remains documentation-only work; application tests do not apply yet.
