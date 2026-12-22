@@ -14,9 +14,11 @@ The working idea is to show the human concern beneath a task, such as trust behi
 
 - **Introduction.** Keep the first screen short. The fixed header places About before Work, then Let’s talk. About leads to the introduction.
 - **What I believe.** Express the principles in plain language. Each links to a project, and each project links back. Use the work to show what a belief changes in practice.
-- **Selected work.** Feature exactly three projects. A scroll-linked image wipe and moving text transition from one to the next in either direction. The fixed timeline follows the same movement. Its six stops are Hello, Beliefs, the three projects and Let’s talk. Keep direct navigation available.
+- **Skills.** Keep small wrapping bubbles between beliefs and work. Replace lorem ipsum only when Nishant supplies the skills.
+- **Selected work.** Feature exactly three projects. The image turns in 3D, followed by the project heading, description and actions. The stagger reverses with scroll. Keep the labeled rail and moving dot without a second progress bar. The fixed timeline follows the same movement. Its six stops are Hello, Beliefs, the three projects and Let’s talk. Keep direct navigation available.
 - **Reading depth.** A headline and short summary give the gist. The image or In brief opens a quick overview. Show process opens a separate, independently scrolling right panel over a dimmed page. It spans half the desktop and most of a phone. A vertical line connects four steps with text and photo slots. The counter and progress line follow the reader.
-- **Contact.** Give “I need” a spacious, full-width section. Visitors can choose a fresh perspective, an idea made tangible, a story brought to life or a creative collaborator. Start a conversation opens a local draft. Nothing is sent or saved. Blush pink is an experiment. Nishant asked to remove the animated eye, which is absent from revision 04.
+- **Contact.** Keep Let’s talk in neutral tones. Draft needs cover brand identity, a business website, a product prototype and a short film or animation. Next displays the choice alongside Name and Email. Back allows changes. No submission, persistence or delivery is configured. Keep the eye out of the design.
+- **Socials.** Use text placeholders until Nishant supplies the platforms and URLs.
 
 ## Working project lineup
 
@@ -44,4 +46,4 @@ Use [Nesil Noble](https://nesilnoble.com/) for project pacing and timeline conti
 
 ## Project record
 
-Keep [ThakurNishantSInha/my-portfolio](https://github.com/ThakurNishantSInha/my-portfolio) private. Version the code, approved assets, content, decisions and handoff together. Keep credentials and private source documents out of commits. Update this brief when direction changes and the handoff after each milestone. The [motion toolkit](MOTION_TOOLKIT.md) is a reference for future work. Creator MCP was used successfully in revision 03. The current prototype runs independently of that connection.
+Ask Nishant before downloading or installing new software or dependencies. Keep [ThakurNishantSInha/my-portfolio](https://github.com/ThakurNishantSInha/my-portfolio) private. Version the code, approved assets, content, decisions and handoff together. Keep credentials and private source documents out of commits. Update this brief when direction changes and the handoff after each milestone. The [motion toolkit](MOTION_TOOLKIT.md) is a reference for future work. Creator MCP was used successfully in revision 03. The current prototype runs independently of that connection.
