@@ -64,12 +64,57 @@
         .project-image:focus-visible,.project-copy:focus-within,.principle:focus-visible{animation:none}
       }
     }
+  
+    .beliefs{padding-block:clamp(88px,13vw,200px)}
+    .principle{padding-block:clamp(30px,3vw,52px)}
+    .work-heading{padding-block:clamp(52px,7vw,110px)}
+    .project{padding-block:clamp(52px,6vw,96px) clamp(86px,10vw,162px)}
+    .project-top{margin-bottom:clamp(32px,3.5vw,58px)}
+    .process{margin-top:clamp(46px,5.6vw,90px)}
+    .process-item{padding-top:22px}
+    .project-copy .actions{margin-top:38px}
+    .contact{--blush:#ffd6e3;min-height:calc(100svh - var(--bar) - 68px);display:grid;align-items:center;padding-block:clamp(96px,12svh,200px);background:var(--blush);box-shadow:0 0 0 100vmax var(--blush);clip-path:inset(0 -100vmax);border:none}
+    .contact-grid{grid-template-columns: .85fr 1.4fr;align-items:start;gap:7%}
+    .contact h2{font-size:clamp(62px,8vw,128px);max-width:none;letter-spacing:-.085em;margin-top:30px;line-height:1}
+    .contact .eyebrow{color:#493740}
+    #eye{display:block;width:1.05em;margin:26px 0 0 -.04em}
+    #eye g{transform-origin:center}
+    .need-options{display:grid;gap:0;margin:0}
+    .need-options button{display:flex;gap:.5em;align-items:center;text-align:left;letter-spacing:-.052em;line-height:1.13;font-size:clamp(24px,3.25vw,52px);padding:clamp(20px,2.7svh,42px) 0;border:0;border-bottom:1px solid #28212740;border-radius:0;color:#725361}
+    .need-options button:first-child{border-top:1px solid #28212740}
+    .need-options button[aria-pressed=true],.need-options button:hover{color:#201b1d;background:none;border-color:#28212740}
+    .need-options button:before{content:"";width:.42em;height:.42em;flex:none;border-radius:100%;border:1px solid;box-sizing:border-box}
+    .need-options button[aria-pressed=true]:before{background:currentColor}
+    .next{width:auto;height:auto;display:flex;align-items:center;gap:32px;padding:14px 24px;border-radius:40px;margin-top:clamp(38px,6svh,78px);font-size:16px;background:var(--ink);color:white}
+    .next span{font-size:24px;line-height:1}
+    .contact-draft{padding:0;border:none;margin-top:40px}
+    .contact-draft p{color:#604651}.contact-draft textarea{background:#ffffff80;border-color:#806370}
+    .footer{padding-block:42px}
+    @media(max-width:760px){
+      .contact-grid{grid-template-columns:1fr;gap:44px}
+      .contact{padding-block:84px 100px}
+      .contact h2{display:flex;align-items:center;gap:24px;margin-top:20px;font-size:clamp(56px,15vw,84px)}
+      #eye{margin:0}
+      .need-options button{font-size:clamp(21px,6.6vw,36px);padding-block:24px}
+      .next{font-size:14px;gap:20px}
+    }
+    @media(prefers-reduced-motion:no-preference){
+      .need-options button:before,.next span{transition:transform .55s var(--ease),background-color .4s}
+      .need-options button[aria-pressed=true]:before{transform:scale(1.22)}
+      .next:hover span{transform:translate(3px,-3px)}
+      .need-options button:hover{transform:translateX(5px)}
+      .contact.seen .invite,.contact.seen .need-options button,.contact.seen .next{animation:arrive .8s var(--ease) backwards}
+      .contact.seen .need-options button:nth-child(2){animation-delay:.08s}
+      .contact.seen .need-options button:nth-child(3){animation-delay:.16s}
+      .contact.seen .need-options button:nth-child(4){animation-delay:.24s}
+      .contact.seen .next{animation-delay:.32s}
+    }
   </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <div class="shell">
-    <header class="header"><a class="brand" href="#hello">NISHANT<span>Portfolio / Wireframe 02</span></a><nav aria-label="Main navigation"><a href="#hello">About</a><a href="#work">Work</a><a href="#contact">Let’s talk ↗</a></nav></header>
+    <header class="header"><a class="brand" href="#hello">NISHANT<span>Portfolio / Wireframe 03</span></a><nav aria-label="Main navigation"><a href="#hello">About</a><a href="#work">Work</a><a href="#contact">Let’s talk ↗</a></nav></header>
     <main id="main">
       <section class="hero chapter" id="hello" aria-labelledby="intro-title">
         <div><div class="eyebrow">01 / Introduction</div><h1 id="intro-title">I make things that help people see things differently.</h1><p>I’m Nishant, a design student. I look for new possibilities in everyday routines and make things that feel at home in them.</p><a class="button" href="#work">Selected work <span aria-hidden="true">↓</span></a></div>
@@ -82,10 +127,17 @@
       <div class="work-heading" id="work"><h2>Selected work</h2><p>Three projects.<br>A closer look at the process.</p></div>
       <div id="projects"></div>
       <section class="contact chapter" id="contact" aria-labelledby="contact-title">
-        <div class="contact-grid"><div><div class="eyebrow">Let’s talk / 06</div><h2 id="contact-title">What are you<br>working on?</h2></div><div>
-          <div class="need-row"><span>I need</span><span id="selected-need" aria-live="polite">a fresh perspective</span><button class="next" id="need-next" aria-label="Continue with selected need" aria-controls="contact-draft" aria-expanded="false">↗</button></div>
-          <div class="need-options" role="group" aria-label="What do you need?"><button aria-pressed="true">a fresh perspective</button><button aria-pressed="false">an idea made tangible</button><button aria-pressed="false">a story brought to life</button><button aria-pressed="false">a creative collaborator</button></div>
-          <p class="contact-note">Choose a starting point, then tap the arrow.</p>
+        <div class="contact-grid"><div class="invite">
+          <div class="eyebrow">06 / Let’s talk</div>
+          <h2 id="contact-title">I need <svg id="eye" aria-hidden="true" viewBox="0 0 240 160"></svg></h2>
+        </div><div>
+          <div class="need-options" role="group" aria-label="What do you need?">
+            <button aria-pressed="true">a fresh perspective</button>
+            <button aria-pressed="false">an idea made tangible</button>
+            <button aria-pressed="false">a story brought to life</button>
+            <button aria-pressed="false">a creative collaborator</button>
+          </div>
+          <button class="next" id="need-next" aria-controls="contact-draft" aria-expanded="false">Start a conversation <span aria-hidden="true">↗</span></button>
           <div class="contact-draft" id="contact-draft" hidden><label for="message">Tell me a little more <span id="draft-context"></span></label><textarea id="message" placeholder="Lorem ipsum dolor sit amet…"></textarea><p>Wireframe only. This message stays on this page; nothing is sent or saved.</p></div>
         </div></div>
       </section>
@@ -148,17 +200,48 @@
       const button = toggleProcess(currentProject, true);
       requestAnimationFrame(() => { button.focus({preventScroll:true}); document.querySelector(`#process-${currentProject}`).scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'}); });
     });
+
+    // Minimal SVG playback for this exact Creator export (ellipse groups only).
+    const art={"v":"5.7.0","fr":30.0,"ip":0.0,"op":90.0,"w":240,"h":160,"meta":{"g":"lottiefiles-creator-mcp 1.14.0"},"layers":[{"ty":4,"nm":"Perspective","ind":1,"ks":{"a":{"a":0,"k":[0.0,0.0]},"p":{"a":0,"k":[120.0,80.0]},"s":{"a":1,"k":[{"t":0.0,"s":[100.0,100.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":6.0,"s":[100.0,100.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":9.3,"s":[100.0,4.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":14.4,"s":[100.0,100.0],"o":{"x":1.0,"y":1.0}}]},"r":{"a":0,"k":0.0},"o":{"a":0,"k":100.0},"sk":{"a":0,"k":0.0},"sa":{"a":0,"k":0.0}},"ao":0,"ip":0.0,"op":90.0,"st":0.0,"sr":1.0,"bm":0,"shapes":[{"ty":"gr","it":[{"ty":"el","nm":"pupil","p":{"a":1,"k":[{"t":0.0,"s":[0.0,0.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":13.5,"s":[0.0,0.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":25.5,"s":[-38.0,0.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":39.0,"s":[-38.0,0.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":51.0,"s":[38.0,0.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":66.0,"s":[38.0,0.0],"o":{"x":0.33,"y":1.0},"i":{"x":0.68,"y":1.0}},{"t":79.5,"s":[0.0,0.0],"o":{"x":1.0,"y":1.0}}]},"s":{"a":0,"k":[102.0,102.0]},"d":1},{"ty":"fl","c":{"a":0,"k":[0.11,0.1,0.1]},"o":{"a":0,"k":100.0},"r":1},{"ty":"tr","a":{"a":0,"k":[0.0,0.0]},"p":{"a":0,"k":[0.0,0.0]},"s":{"a":0,"k":[100.0,100.0]},"r":{"a":0,"k":0.0},"o":{"a":0,"k":100.0},"sk":{"a":0,"k":0.0},"sa":{"a":0,"k":0.0}}]},{"ty":"gr","it":[{"ty":"el","nm":"white","p":{"a":0,"k":[0.0,0.0]},"s":{"a":0,"k":[210.0,117.0]},"d":1},{"ty":"fl","c":{"a":0,"k":[1.0,1.0,1.0]},"o":{"a":0,"k":100.0},"r":1},{"ty":"tr","a":{"a":0,"k":[0.0,0.0]},"p":{"a":0,"k":[0.0,0.0]},"s":{"a":0,"k":[100.0,100.0]},"r":{"a":0,"k":0.0},"o":{"a":0,"k":100.0},"sk":{"a":0,"k":0.0},"sa":{"a":0,"k":0.0}}]},{"ty":"gr","it":[{"ty":"el","nm":"outline","p":{"a":0,"k":[0.0,0.0]},"s":{"a":0,"k":[220.0,127.0]},"d":1},{"ty":"fl","c":{"a":0,"k":[0.11,0.1,0.1]},"o":{"a":0,"k":100.0},"r":1},{"ty":"tr","a":{"a":0,"k":[0.0,0.0]},"p":{"a":0,"k":[0.0,0.0]},"s":{"a":0,"k":[100.0,100.0]},"r":{"a":0,"k":0.0},"o":{"a":0,"k":100.0},"sk":{"a":0,"k":0.0},"sa":{"a":0,"k":0.0}}]}]},{"ty":4,"nm":"background","ind":2,"ks":{"a":{"a":0,"k":[0.0,0.0]},"p":{"a":0,"k":[120.0,80.0]},"s":{"a":0,"k":[100.0,100.0]},"r":{"a":0,"k":0.0},"o":{"a":0,"k":100.0},"sk":{"a":0,"k":0.0},"sa":{"a":0,"k":0.0}},"ao":0,"ip":0.0,"op":90.0,"st":0.0,"sr":1.0,"bm":0,"shapes":[{"ty":"rc","nm":"background","p":{"a":0,"k":[0.0,0.0]},"s":{"a":0,"k":[240.0,160.0]},"r":{"a":0,"k":0.0},"d":1},{"ty":"fl","c":{"a":0,"k":[1.0,1.0,1.0]},"o":{"a":0,"k":0.0},"r":1}]}],"assets":[]};
+    const eye=document.querySelector('#eye'), layer=art.layers[0];
+    const svg=tag=>document.createElementNS('http://www.w3.org/2000/svg',tag);
+    const group=eye.appendChild(svg('g'));
+    let pupil;
+    for(const {it:[shape,paint]} of [...layer.shapes].reverse()){
+      const el=group.appendChild(svg('ellipse'));
+      el.setAttribute('cx',120);el.setAttribute('cy',80);
+      el.setAttribute('rx',shape.s.k[0]/2);el.setAttribute('ry',shape.s.k[1]/2);
+      el.setAttribute('fill','rgb('+paint.c.k.map(v=>Math.round(v*255)).join(',')+')');
+      if(shape.nm==='pupil')pupil=el;
+    }
+    const motion=matchMedia('(prefers-reduced-motion: reduce)');
+    function track(el,keys,value){
+      const frames=keys.map(({s,t,o,i})=>({offset:t/art.op,transform:value(s),
+        easing:i?'cubic-bezier('+[o.x,o.y,i.x,i.y].join(',')+')':'linear'}));
+      frames.push({...frames.at(-1),offset:1});
+      return el.animate(frames,1000*art.op/art.fr);
+    }
+    const observer=new IntersectionObserver(entries=>{
+      if(!entries.some(entry=>entry.isIntersecting))return;
+      observer.disconnect();
+      if(motion.matches)return;
+      document.querySelector('.contact').classList.add('seen');
+      const anims=[track(group,layer.ks.s.k,s=>'scaleY('+s[1]/100+')'),
+        track(pupil,layer.shapes[0].it[0].p.k,s=>'translateX('+s[0]+'px)')];
+      motion.addEventListener('change',()=>anims.forEach(a=>a.cancel()),{once:true});
+    },{rootMargin:'0px 0px -90px 0px'});
+    observer.observe(document.querySelector('.invite'));
     const options = [...document.querySelectorAll('.need-options button')];
     options.forEach(button => button.addEventListener('click', () => {
       options.forEach(option => option.setAttribute('aria-pressed', String(option === button)));
-      document.querySelector('#selected-need').textContent = button.textContent;
+      
       document.querySelector('#draft-context').textContent = `— ${button.textContent}`;
     }));
     document.querySelector('#need-next').addEventListener('click', () => {
       document.querySelector('#contact-draft').hidden = false;
-      document.querySelector('#draft-context').textContent = `— ${document.querySelector('#selected-need').textContent}`;
+      document.querySelector('#draft-context').textContent = `— ${options.find(option=>option.getAttribute('aria-pressed')==='true').textContent}`;
       document.querySelector('#need-next').setAttribute('aria-expanded','true');
-      document.querySelector('#message').focus();
+      const message=document.querySelector('#message');message.focus({preventScroll:true});message.scrollIntoView({block:'center'});
     });
     document.querySelectorAll('.track a').forEach((link,i)=>{if(stories[i-2])link.textContent=stories[i-2].name});
     const chapters = [...document.querySelectorAll('.chapter')];

@@ -1,4 +1,4 @@
-# Portfolio wireframe 02
+# Portfolio wireframe 03
 
 ## Current brief and handoff
 
@@ -18,8 +18,15 @@ These are interpretations of the strengths, not evidence of outcomes. Let visito
 
 About → What I believe → Selected work → I need. Each belief links to its example. Each project links back to the belief. A fixed timeline tracks all six chapters. Project images and In brief open a dialog. Escape, Close and backdrop dismiss it. Explore the process expands inline. The contact draft stays local.
 
-The work section borrows concise project storytelling from [Nesil Noble](https://nesilnoble.com/). Alternating image placement and scroll-linked reveals guide the eye. [Awake](https://www.awakeagency.dev/) inspired the contact selector and [Griflan](https://labs.griflan.com/) the short overviews. Motion uses native CSS with static fallback and reduced-motion support. See MOTION_TOOLKIT.md for tools. Creator MCP requires local account authorization. Check connection before use. No Lottie asset is embedded.
+The work section borrows concise project storytelling from [Nesil Noble](https://nesilnoble.com/). Alternating image placement and scroll-linked reveals guide the eye. [Awake](https://www.awakeagency.dev/) inspired the contact selector and [Griflan](https://labs.griflan.com/) the short overviews. Motion uses native CSS with static fallback and reduced-motion support. See MOTION_TOOLKIT.md for tools. Creator MCP requires local account authorization. Check connection before use. The exported animation is now embedded in the HTML.
 
 ## Next session
 
-Review beliefs in Nishant’s voice, compare the three examples with a more varied lineup, confirm audience and desired action, then storyboard one small animation. Check the header, links, dialog, timeline and motion on mobile and desktop after edits. Production implementation, final media and contact delivery remain open.
+Review beliefs in Nishant’s voice, compare the three examples with a more varied lineup, confirm audience and desired action, then review the motion and spacing. Check the header, links, dialog, timeline and motion on mobile and desktop after edits. Production implementation, final media and contact delivery remain open.
+
+
+## Revision 03 / spacing and motion
+
+This is the latest handoff. More breathing room separates chapters, images, process strips and the contact invitation. The full-width blush background and four large, stacked options explore the final section of Awake. The color is provisional. Select a need and choose Start a conversation to test the local draft.
+
+Creator MCP login and export succeeded. The original eye animation in perspective.json was created in the Creator document nishant-perspective-03. It interprets “see things differently” as a blink and changing gaze. Its 90 frames play once over three seconds on contact entry. Reduced motion keeps the eye still. The HTML includes the exact JSON and a small SVG player specific to these ellipse and keyframe tracks. Keep the embedded copy and export in sync. Use a general Lottie player for future complex assets. Do not commit credentials or temporary download links.
