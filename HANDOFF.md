@@ -1,81 +1,59 @@
-# Agent handoff
+# Agent handoff · Wireframe 04
 
+**Resume with the project sequence and Show process panel.** Nishant last requested smoother transitions linked to the timeline, a half-page process panel over a shaded background and removal of the eye. All three are implemented. The next step is to review the experience with him. No feedback on revision 04 has been recorded yet. Production work has not started.
 
-Current phase: Medium-fidelity wireframe review. Production website implementation has not started.
+## Start here
 
+1. Read [PROJECT_BRIEF.md](PROJECT_BRIEF.md) for the approved headline, broad designer identity, natural fit with everyday life, references and open decisions. Read [WIREFRAME.md](WIREFRAME.md) for the current interaction notes. This handoff supersedes earlier milestone instructions.
+2. Use the private repository [ThakurNishantSInha/my-portfolio](https://github.com/ThakurNishantSInha/my-portfolio), branch **main**. The current [prototype commit](https://github.com/ThakurNishantSInha/my-portfolio/commit/0ab5950eeab958a2c4243ce812d5b0db0505af78) and [wireframe notes](https://github.com/ThakurNishantSInha/my-portfolio/commit/bc3eaec159009efc0ca0fcf6f5ce40d2319a9089) are the revision 04 baseline. Check for newer work before editing.
+3. Download [portfolio-wireframe.html](portfolio-wireframe.html) and open it directly in a modern browser. GitHub displays the source. No install, build, API keys, fonts, external libraries or server are required. Alternatively, use an authenticated Git client.
 
-## Latest milestone: wireframe 01
-
-The owner authorized a simple medium-fidelity prototype with image boxes and lorem ipsum, plus researched animation tools and MCP recommendations. The prototype is now in `portfolio-wireframe.html`; structure and interaction notes are in `WIREFRAME.md`, and sources, connection routes, and limits are in `MOTION_TOOLKIT.md`. No new MCP service was connected, installed, or purchased.
-
-Open the HTML file directly in a modern browser; there are no dependencies, install steps, or build commands. GitHub displays the HTML source: download it before opening. A temporary preview was served at http://127.0.0.1:4173/ during this session; that address works only while the local helper is running, so the tracked HTML file is the portable deliverable.
-
-Implemented: short introduction, three placeholder project chapters, fixed timeline with active marker and progress, quick-overview dialogs, expandable process, and an I need selector that opens a local draft field. Nothing is sent or saved by the contact prototype. Media and long-form copy are placeholders. Real projects, visual identity, cinematic scroll choreography, final stack, and deployment remain undecided.
-
-Validation: inline JavaScript syntax checked with Node; desktop layout and 390px layout inspected in the browser (no horizontal overflow in the checked narrow view); project overview, overview-to-process transition, active timeline, and contact selection/reveal manually exercised. This is a functional wireframe, not a production accessibility or cross-browser audit.
-
-References requested by the owner: Nesil Noble for the timeline, Awake Agency for restraint and I need selection, Griflan Labs for quick summaries. See WIREFRAME.md for source links.
-
-**Immediate next step:** Review the wireframe proportions and interaction depth with the owner, then agree on visual direction and a motion storyboard. Keep real-project selection aside until the owner returns to it. Clarify audience and desired contact action before final copy and backend work.
-
-## Read first
-Read PROJECT_BRIEF.md and PORTFOLIO_REVIEW.md for the current direction and evidence, then POSITIONING_EXPLORATION.md for the original Gallup interpretation. The owner wants this private repository to contain the code, assets, content, design decisions, and documentation needed to continue without the chat.
-
-
-## Confirmed direction
-- Nishant is a design student who wants a broad designer identity across disciplines, beyond a UX-specific label.
-- Agreed central line: **I make things that help people see things differently.**
-- Additional principle: create things that fit naturally into the user's environment and respect existing habits, surroundings, and ways of living.
-- He wants to communicate a different way of thinking as well as the ability to make.
-- Continue ideation before writing website code.
-
-
-The profile and supporting line in PORTFOLIO_REVIEW.md are drafts awaiting response. Do not imply they have been approved. Gallup themes are an internal reflection lens, not proof of design skill.
-
-
-## Progress
-Created private repository ThakurNishantSInha/my-portfolio with default branch main. Added initial brief, positioning exploration, and this handoff. Reviewed the existing portfolio at https://bynishant.framer.media/ in the owner's browser after earlier tool-access failures. PORTFOLIO_REVIEW.md now records all seven listed project areas, evidence, limitations, and questions.
-
-
-Reviewed homepage, About, project index, and six case-study narratives: Unplug, Veda, Trace, What Am I?, DesignUp, and Wipro. Red Bull has only an index description. Embedded films, motion pieces, external Figma files, and full chair pitch remain unreviewed. Do not claim tested outcomes from proposal narratives.
-
-
-A standalone HTML/CSS/JavaScript wireframe has been added. No production framework, imported assets, CI, deployment, domain, or automated application test suite has been configured. No local checkout or CLI authentication has been established; documentation commits used GitHub's signed-in browser UI.
-
-
-## Setup
-Documentation requires no runtime. Edit it directly in GitHub, or authenticate an authorized Git client and run:
-
-
-```sh
+~~~sh
 git clone https://github.com/ThakurNishantSInha/my-portfolio.git
 cd my-portfolio
 git status
-```
+git log -5 --oneline
+~~~
 
+If a checkout already exists, inspect its branch and local changes first. Prior edits used the signed-in GitHub browser. Browser sign-in does not establish CLI access. The previous local preview at http://127.0.0.1:4173/#project-1 works only while its temporary helper runs. The helper is outside the repository. Use the tracked HTML as the portable source.
 
-Browser sign-in does not imply CLI authentication. Use the credential manager or an existing authorized workflow; never track credentials. There are no installation, development, build, or test commands yet. Add exact commands and supported versions once the implementation approach is selected.
+## First review with Nishant
 
+Open the first project using the Unplug timeline link. Scroll forward and back through Veda and Trace, watching the image, headline and marker. Open Show process, scroll to step four, close it and check the same project is still in view. Ask how the pace feels and whether the panel shows enough of the project behind it. Keep the current examples until Nishant wants to revisit project selection.
 
-## Immediate next conversation
-Prioritize the wireframe review described in the latest milestone above. Revisit individual contributions and project selection when the owner is ready; audience and visitor action remain open.
+## Where to edit
 
+All markup, CSS and JavaScript live in the single HTML file. Search for the following names.
 
-## Pending tasks
-- [ ] Refine proposed profile with the owner using actual project examples.
-- [ ] Clarify audience, opportunity sought, and primary visitor action.
-- [ ] Gather project process artifacts, individual roles, testing, and outcomes.
-- [ ] Review films, motion work, and chair pitch if needed; do not infer their execution from written summaries.
-- [ ] Resolve Veda year discrepancy: index says 2026, case study says 2025.
-- [ ] Select launch projects; inventory content, media, sources, and publication permissions.
-- [ ] Agree visual direction, sitemap, hierarchy, interactions, and mobile behavior.
-- [ ] Agree accessibility, reduced-motion, performance, timeline, budget, and maintenance expectations.
-- [ ] Review completed brief with the owner, then select stack and hosting before implementation.
+| Area | Location and behavior |
+| --- | --- |
+| Copy and examples | The stories array drives belief links, projects, quick overviews and step copy. The steps and captions arrays supply four step names and twelve labelled photo boxes. Keep indexes aligned. Three projects are assumed in the timeline, anchor IDs and scroll math. |
+| Scroll sequence | layout measures space, selects pinned or stacked display and assigns anchor targets. updateTimeline drives image clipping, text movement, active project and marker. Preserve the stacked fallback for reduced motion or insufficient room. |
+| Project summaries | The cover and In brief open the overview dialog. Its process button leads to the same panel as Show process. |
+| Process panel | showProcess populates the drawer. readProgress updates the step counter, dots and progress line. The native dialog is 50vw on desktop and 94vw at widths up to 900px. The background is dimmed. The panel scrolls independently. |
+| Contact | The full-width blush section contains four choices and a local message draft. No submission, storage or backend exists. Preserve the owner’s decision to remove the eye. |
 
+## What changed
 
-## Handoff and verification practice
-Keep the repository private. Commit meaningful increments with related content and documentation. Record decisions and rationale, distinguishing proposals from approvals. Keep this handoff current with progress, setup, pending tasks, exact validation results, known issues, and immediate next steps.
+- **01** established the standalone wireframe, overview, timeline and local contact draft.
+- **02** fixed the header with About before Work, added the beliefs and linked provisional projects.
+- **03** expanded spacing and contact. LottieFiles Creator MCP was authenticated and used to export [perspective.json](perspective.json). This is now a historical asset. Authentication is local to the environment. Consult [MOTION_TOOLKIT.md](MOTION_TOOLKIT.md) and check access before future Creator work. Never commit secrets or temporary sign-in links.
+- **04** retired the eye, synchronised scrolling with the project transitions and replaced the inline process expansion with the current dialog. The site uses native browser features and does not load the Lottie export.
 
+## Verification and limits
 
-Repository Private visibility and documentation commits were verified in GitHub. Wireframe checks are recorded in the latest milestone above; no production build or application test suite is configured.
+Revision 04 was manually exercised on desktop and at 390 × 844. Checks covered the active timeline, forward and reverse project navigation, process opening, progression to step four, Escape and stationary page position while scrolling inside the panel. The narrow view had no horizontal overflow in the checked state. Earlier revisions exercised the overview and contact draft. There is no automated test suite, cross-browser sign-off or accessibility audit.
 
+After edits, retest direct project links, both directions of the scroll transition, and all three projects. Test both paths into Show process, counter reset, close button, backdrop, Escape and keyboard focus return. Check reduced motion, short screens, zoom, resizing, touch scrolling and the local-only contact flow. Confirm the fixed bars do not obscure controls.
+
+## Content and outstanding work
+
+- The headline in the brief is approved. The supporting bio, beliefs and case narratives are drafts. See [POSITIONING_EXPLORATION.md](POSITIONING_EXPLORATION.md) and [PORTFOLIO_REVIEW.md](PORTFOLIO_REVIEW.md). Strengths are an interpretation aid. Do not infer tested outcomes or individual credit from the concepts.
+- The [old portfolio](https://bynishant.framer.media/) review covered the homepage, About, index and six written cases. What Am I?, DesignUp and Wipro are alternatives alongside the three examples. Red Bull had only an index description. Films, motion execution, external Figma files and the full chair pitch still need review if selected.
+- Confirm the audience, desired opportunity and primary action. Once Nishant is ready, confirm the lineup, personal contributions to Unplug and Veda, evidence of testing and the Veda date discrepancy (index 2026, case page 2025).
+- Collect approved covers, portrait, twelve process photos or equivalent artifacts, captions, alt text, source credits and publication permissions. Retain placeholders until suitable material is available.
+- Agree on typography, palette, motion, final content, accessibility, performance, contact delivery and project scope before choosing production tools, hosting, domain, budget and launch schedule.
+
+## Continue responsibly
+
+Keep the repository private. Commit meaningful changes with their assets and decisions. Update the brief for direction changes and this handoff for progress, setup, tests, limitations and next actions. Verify the saved files on main. No public deployment or external contact delivery is configured.
