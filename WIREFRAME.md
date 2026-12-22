@@ -1,63 +1,25 @@
-# Portfolio wireframe 01
+# Portfolio wireframe 02
 
-Status: medium-fidelity structure and interaction study. This is not the final visual design or final portfolio content.
+## Current brief and handoff
 
-## Open the prototype
+This revision supersedes the wireframe 01 notes in the brief and handoff. Open `portfolio-wireframe.html` in a modern browser. No installation, network, fonts, or build step required. The owner requested a fixed header, About before Work, smoother transitions, a Nesil Noble-inspired work section and beliefs connected to projects through CliftonStrengths.
 
-Open `portfolio-wireframe.html` directly in a modern browser. It is one self-contained file: no dependencies, installation, build step, network requests, or external fonts. GitHub's HTML file view shows source; download the file and open it locally to interact with it.
+## Story and decisions
 
-For an optional local server from the repository root, use any existing static server. No server is needed for the prototype itself.
+Keep the approved headline “I make things that help people see things differently.” The supporting introduction, beliefs and case summaries are drafts for review. The three example projects demonstrate the connections and can change. Keep image boxes until actual assets are selected.
 
-## Owner direction incorporated
+- **Unplug / Restorative and Relator.** The question behind scheduling breaks is trust. Ask whether the owner’s view could undermine the staff member’s ability to disconnect.
+- **Veda / Individualisation and Relator.** A pilgrimage is personal. Test where guidance is welcome and when it should recede.
+- **Trace / Arranger and Futuristic.** Reorganising language, milestones and documentation suggests another way to experience coursework. Check whether students actually feel more ownership.
 
-- Broad designer identity; the central line remains **I make things that help people see things differently.**
-- Design should fit naturally into people's surroundings, habits, and ways of living.
-- A short introduction, exactly three featured projects, and evidence of process and creativity.
-- Nesil Noble: a persistent timeline and sense of progression through the page.
-- Awake Agency: restrained composition and an interactive “I need ___” invitation.
-- Griflan Labs: quick project overviews for visitors who do not want a full case study.
-- Plain image boxes and lorem ipsum for this first wireframe. No real project has been selected or substituted.
+These are interpretations of the strengths, not evidence of outcomes. Let visitors encounter the design questions first. Confirm personal contributions to team projects before publishing. Consider testing a film or physical project in one slot to show range.
 
-## Page structure
+## Experience
 
-1. Header: name, Work, About (the introduction), and Let's talk.
-2. Introduction: placeholder heading, short placeholder biography, portrait box, and a work link.
-3. Selected work: three vertically stacked project chapters. Each has a large image box, short description, quick overview, and process access.
-4. Process strip for each project: what I noticed, questioned, tried, and made. Expand for three placeholder process artifacts.
-5. “I need ___”: selectable intentions followed by a local message field.
-6. Footer and persistent page timeline: Hello, Project 01, Project 02, Project 03, Let's talk.
+About → What I believe → Selected work → I need. Each belief links to its example. Each project links back to the belief. A fixed timeline tracks all six chapters. Project images and In brief open a dialog. Escape, Close and backdrop dismiss it. Explore the process expands inline. The contact draft stays local.
 
-## Interactions available
+The work section borrows concise project storytelling from [Nesil Noble](https://nesilnoble.com/). Alternating image placement and scroll-linked reveals guide the eye. [Awake](https://www.awakeagency.dev/) inspired the contact selector and [Griflan](https://labs.griflan.com/) the short overviews. Motion uses native CSS with static fallback and reduced-motion support. See MOTION_TOOLKIT.md for tools. Creator MCP requires local account authorization. Check connection before use. No Lottie asset is embedded.
 
-- Scroll progress and active chapter marker; each marker is also a jump link.
-- Click a project image or “In brief” to open its quick overview. The image offers a small hover cue; information is also available by keyboard and tap.
-- Close a dialog using Close, Escape, or the backdrop. Focus returns to its trigger.
-- “Explore the process” expands that project's process area. The overview's process button closes the dialog, opens the corresponding section, and takes the visitor there.
-- Select a need and use the arrow to reveal the message field. It does not send or save anything and has no backend.
-- Mobile layout stacks content; reduced-motion preference disables smooth scrolling and transitions.
+## Next session
 
-## Deliberate limits
-
-This tests hierarchy, proportions, navigation, and interaction depth. The actual headline is intentionally lorem ipsum, following the owner's request. UI labels remain descriptive so the wireframe can be tested. There are no stock assets, production motion libraries, real contact submission, analytics, external requests, persistence, or final project pages.
-
-The timeline is a lightweight functional study. The cinematic pacing, scroll choreography, final easing, visual branding, and assets remain to be designed after feedback. All copy except the previously agreed central line remains provisional.
-
-## Review prompts
-
-- Is the introduction short enough and the first project easy to reach?
-- Do the project chapters feel appropriately spacious?
-- Does the quick overview give enough context without a deep dive?
-- Should detailed process remain inline or become a separate case-study page?
-- Does the “I need” language fit the people the owner wants to attract?
-
-## Next steps
-
-Review desktop and mobile proportions with the owner. Confirm the audience and primary action. Agree the visual system and motion storyboard before replacing placeholders with selected projects. Consult `MOTION_TOOLKIT.md` for researched animation tools and MCP options. Update the project brief and handoff at the next decision milestone.
-
-## Inspiration sources
-
-- https://nesilnoble.com/
-- https://www.awakeagency.dev/
-- https://labs.griflan.com/
-
-The prototype adapts the requested interaction concepts; no source assets, branding, or code from these sites were copied.
+Review beliefs in Nishant’s voice, compare the three examples with a more varied lineup, confirm audience and desired action, then storyboard one small animation. Check the header, links, dialog, timeline and motion on mobile and desktop after edits. Production implementation, final media and contact delivery remain open.
