@@ -1,11 +1,11 @@
 # Agent handoff · Wireframe 04
 
-**Resume with the project sequence and Show process panel.** Nishant last requested smoother transitions linked to the timeline, a half-page process panel over a shaded background and removal of the eye. All three are implemented. The next step is to review the experience with him. No feedback on revision 04 has been recorded yet. Production work has not started.
+**Resume with the updated Wireframe 04.** Review the staggered 3D project changes and the two-step contact flow with Nishant. The next content inputs are the real skill names and social links. Ask before downloading or installing any new software or dependencies. Keep the repo private and do not publish or deploy.
 
 ## Start here
 
 1. Read [PROJECT_BRIEF.md](PROJECT_BRIEF.md) for the approved headline, broad designer identity, natural fit with everyday life, references and open decisions. Read [WIREFRAME.md](WIREFRAME.md) for the current interaction notes. This handoff supersedes earlier milestone instructions.
-2. Use the private repository [ThakurNishantSInha/my-portfolio](https://github.com/ThakurNishantSInha/my-portfolio), branch **main**. The current [prototype commit](https://github.com/ThakurNishantSInha/my-portfolio/commit/0ab5950eeab958a2c4243ce812d5b0db0505af78) and [wireframe notes](https://github.com/ThakurNishantSInha/my-portfolio/commit/bc3eaec159009efc0ca0fcf6f5ce40d2319a9089) are the revision 04 baseline. Check for newer work before editing.
+2. Use the private repository [ThakurNishantSInha/my-portfolio](https://github.com/ThakurNishantSInha/my-portfolio), branch **main**. The current [prototype commit](https://github.com/ThakurNishantSInha/my-portfolio/commit/4ba59b534ab904b13115c51c57179d73d953e808) and [wireframe notes](https://github.com/ThakurNishantSInha/my-portfolio/commit/caec6b0969cdc73310753e6ca0cc950c7258edad) are the revision 04 baseline. Check for newer work before editing.
 3. Download [portfolio-wireframe.html](portfolio-wireframe.html) and open it directly in a modern browser. GitHub displays the source. No install, build, API keys, fonts, external libraries or server are required. Alternatively, use an authenticated Git client.
 
 ~~~sh
@@ -28,10 +28,11 @@ All markup, CSS and JavaScript live in the single HTML file. Search for the foll
 | Area | Location and behavior |
 | --- | --- |
 | Copy and examples | The stories array drives belief links, projects, quick overviews and step copy. The steps and captions arrays supply four step names and twelve labelled photo boxes. Keep indexes aligned. Three projects are assumed in the timeline, anchor IDs and scroll math. |
-| Scroll sequence | layout measures space, selects pinned or stacked display and assigns anchor targets. updateTimeline drives image clipping, text movement, active project and marker. Preserve the stacked fallback for reduced motion or insufficient room. |
+| Scroll sequence | layout measures space, selects pinned or stacked display and assigns anchor targets. updateTimeline drives the moving marker and selected project. rotateProjects uses the same scroll position with staggered perspective rotations. The extra progress line was removed. Preserve the stacked fallback for reduced motion or insufficient room. |
 | Project summaries | The cover and In brief open the overview dialog. Its process button leads to the same panel as Show process. |
 | Process panel | showProcess populates the drawer. readProgress updates the step counter, dots and progress line. The native dialog is 50vw on desktop and 94vw at widths up to 900px. The background is dimmed. The panel scrolls independently. |
-| Contact | The full-width blush section contains four choices and a local message draft. No submission, storage or backend exists. Preserve the owner’s decision to remove the eye. |
+| Contact | Neutral Let’s talk section. Choose one specific need, then Next reveals the selection, Name and Email. Back keeps the choice. No submit action, storage or destination. |
+| Placeholder content | Replace the eight lorem ipsum items in .skills and three non-linked .socials entries only with owner-provided content. |
 
 ## What changed
 
@@ -40,7 +41,11 @@ All markup, CSS and JavaScript live in the single HTML file. Search for the foll
 - **03** expanded spacing and contact. LottieFiles Creator MCP was authenticated and used to export [perspective.json](perspective.json). This is now a historical asset. Authentication is local to the environment. Consult [MOTION_TOOLKIT.md](MOTION_TOOLKIT.md) and check access before future Creator work. Never commit secrets or temporary sign-in links.
 - **04** retired the eye, synchronised scrolling with the project transitions and replaced the inline process expansion with the current dialog. The site uses native browser features and does not load the Lottie export.
 
+- **04 follow-up** added skills, a single labeled timeline with a moving dot, staggered 3D transitions, a neutral contact flow and a social footer. No new software or dependencies were needed.
+
 ## Verification and limits
+
+The follow-up was checked in the local preview on desktop and at 390 × 844. Checks included different image and title rotation angles, forward and reverse timeline navigation, drawer scrolling through step four, Escape, choosing a need, Next, Back, changing the choice and checking the fields. No social links or contact submission exist.
 
 Revision 04 was manually exercised on desktop and at 390 × 844. Checks covered the active timeline, forward and reverse project navigation, process opening, progression to step four, Escape and stationary page position while scrolling inside the panel. The narrow view had no horizontal overflow in the checked state. Earlier revisions exercised the overview and contact draft. There is no automated test suite, cross-browser sign-off or accessibility audit.
 
