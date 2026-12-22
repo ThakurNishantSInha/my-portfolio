@@ -2,48 +2,42 @@
 
 **Current phase — Wireframe 04 review.** Nishant has authorised interactive prototyping. The production site, launch projects and visual identity are still open. Start with the [standalone prototype](portfolio-wireframe.html), [interaction notes](WIREFRAME.md) and [agent handoff](HANDOFF.md).
 
-## What the portfolio should communicate
+## Design direction
 
 > I make things that help people see things differently.
 
-This is the approved headline. Nishant is a design student who wants to be recognised as a designer across disciplines. Show both how he thinks through someone’s problem and how he makes something tangible. His work should fit naturally into people’s surroundings, habits and lives. Avoid narrowing his identity to UX.
+This is Nishant’s approved headline. He is a design student working across disciplines. Show how he thinks through someone’s problem and makes the idea tangible. A good intervention fits naturally into people’s surroundings, habits and lives. Keep the identity broad enough to encompass digital products, services, physical design, film and motion.
 
-The working idea is to show the human concern beneath a task, such as trust behind a break schedule. Give visitors a quick way to understand each project and an optional path through the decisions that shaped it. The supporting introduction, beliefs, project copy and audience assumptions remain drafts.
+The central idea is to reveal the human concern underneath a task, such as trust behind a break schedule. Avoid narrowing Nishant’s identity to UX. Give visitors a short route to the idea and an optional path through the process. Supporting copy, beliefs, selection of work and audience assumptions are provisional.
 
-## Experience requested by Nishant
+## Experience
 
-- **Introduction.** Keep the first screen short. The fixed header places About before Work, then Let’s talk. About leads to the introduction.
-- **What I believe.** Express the principles in plain language. Each links to a project, and each project links back. Use the work to show what a belief changes in practice.
-- **Skills.** Keep small wrapping bubbles between beliefs and work. Replace lorem ipsum only when Nishant supplies the skills.
-- **Selected work.** Feature exactly three projects. The image turns in 3D, followed by the project heading, description and actions. The stagger reverses with scroll. Keep the labeled rail and moving dot without a second progress bar. The fixed timeline follows the same movement. Its six stops are Hello, Beliefs, the three projects and Let’s talk. Keep direct navigation available.
-- **Reading depth.** A headline and short summary give the gist. The image or In brief opens a quick overview. Show process opens a separate, independently scrolling right panel over a dimmed page. It spans half the desktop and most of a phone. A vertical line connects four steps with text and photo slots. The counter and progress line follow the reader.
-- **Contact.** Keep Let’s talk in neutral tones. Draft needs cover brand identity, a business website, a product prototype and a short film or animation. Next displays the choice alongside Name and Email. Back allows changes. No submission, persistence or delivery is configured. Keep the eye out of the design.
-- **Socials.** Use text placeholders until Nishant supplies the platforms and URLs.
+- **About.** Short introduction and portrait placeholder. Keep the fixed navigation in the order About, Work, Let’s talk. Work places the heading below the header with a responsive offset.
+- **What I believe.** Each belief links to an example and each example links back. Use plain language to show how each belief shapes a design decision.
+- **Skills.** Eight wrapping placeholder bubbles separate beliefs from work. Replace the lorem ipsum when Nishant supplies his skills.
+- **Selected work.** Three projects with concise headlines, covers and descriptions. A six-stop labeled timeline connects Hello, Beliefs, the three projects and Let’s talk. Preserve the moving dot and direct chapter navigation. Scroll rotates the images and text in sequence, reversing as the visitor scrolls back. Keep just one progress rail. Only one project’s copy is visible at a time. On narrow screens the rotation fits above the headline. Short screens and reduced-motion mode use stacked projects.
+- **Reading depth.** Click a cover or In brief to see the rounded overview. Show process opens a scrollable panel over the dimmed page. A sticky counter and progress line track four linked steps with text and photo slots. The panel covers half the desktop and most of a phone.
+- **Let’s talk.** Keep the neutral styling. Choose a brand identity, business website, product prototype or short film/animation. Next retains the need. Name and email are required, and a message is optional. Back permits changes. Open email draft prepares an email to nishantsinha2406@gmail.com in the visitor’s mail app. The visitor reviews and sends it. No booking calendar, backend, automatic sending or persistence.
+- **Socials.** Keep the three placeholders unlinked until Nishant supplies real accounts and URLs.
 
-## Working project lineup
+## Working selection
 
-The table connects the current draft beliefs to the five Gallup themes. These are editorial interpretations for review. The themes alone cannot establish skill, individual contribution or impact.
-
-| Example | Draft belief | Strengths | Design question |
+| Project | Draft belief | Strengths | Question to explore |
 | --- | --- | --- | --- |
-| Unplug · team of six | A small friction can hide a bigger question. | Restorative, Relator | How much reassurance can owners receive before a break feels monitored? |
-| Veda · team of four | Design should know when to step back. | Individualisation, Relator | When should a pilgrimage service offer guidance, and when should it stay quiet? |
-| Trace · individual | The words we use can change what we imagine. | Arranger, Futuristic | Could language and milestones help students take ownership of coursework? |
+| Unplug · team of six | A small friction can hide a bigger question. | Restorative, Relator | When does reassurance for an owner become monitoring for staff? |
+| Veda · team of four | Design should know when to step back. | Individualisation, Relator | When should guidance give way to quiet during a pilgrimage? |
+| Trace · individual | The words we use can change what we imagine. | Arranger, Futuristic | How might milestones and language affect ownership of coursework? |
 
-Nishant deferred final selection. Keep these examples provisional. When he returns to selection, consider whether film, motion or a physical design would demonstrate more range. Use [positioning exploration](POSITIONING_EXPLORATION.md) and the [existing portfolio review](PORTFOLIO_REVIEW.md) for context and evidence limits.
+These strengths inform the editorial approach. They cannot establish individual credit or outcomes. When Nishant returns to selection, consider whether a film, motion or physical project would better demonstrate range. The [positioning exploration](POSITIONING_EXPLORATION.md) and [existing portfolio review](PORTFOLIO_REVIEW.md) contain the original evidence and limitations.
 
-## Visual references
+## Visual and motion direction
 
-Use [Nesil Noble](https://nesilnoble.com/) for project pacing and timeline continuity, [Awake](https://www.awakeagency.dev/) for restrained composition and the scale of the “I need” interaction, and [Griflan](https://labs.griflan.com/) for quick image-led summaries. Keep the execution original. Current typography, neutral image boxes, tints and spacing are studies. Preserve a readable stacked fallback for reduced motion and limited space.
+Retain the typography, warm neutral palette, tinted project faces and all placeholders. Use subtle contrast, early reveals, short feedback and native dialog transitions. Keep the eye off the page and preserve perspective.json as an original asset. Use [Nesil Noble](https://nesilnoble.com/) for pacing, [Awake](https://www.awakeagency.dev/) for expressive type movement and the contact flow, and [Griflan](https://labs.griflan.com/) for brief overviews. Keep execution original. [Motion toolkit](MOTION_TOOLKIT.md) records optional tools. No runtime library is required.
 
-## Decisions still needed
+## Open decisions
 
-1. Review the transition timing, timeline and process panel with Nishant. Confirm whether the beliefs sound like him.
-2. Define the opportunity sought, primary audience, visitor takeaway and preferred next action.
-3. Choose the final three works. Verify personal roles, dates, evidence and media rights. Gather the portrait, covers, process photos and captions, supporting bio, résumé and links as appropriate.
-4. Agree on visual identity, remaining page structure, final copy, motion, accessibility and performance goals.
-5. Decide how contact should work, then choose the production stack, hosting, domain, schedule, budget and maintenance plan. No deployment has been approved or configured.
+Review the transition timing and process panel with Nishant. Confirm whether the beliefs sound like him. Confirm primary audience, opportunities sought, visitor action, biography, résumé and final lineup. Verify roles, dates, outcomes, image rights, alt text and captions. Gather skills, social destinations, portrait, project covers and process artifacts. Review motion, accessibility, performance and future maintenance before deciding production stack, domain, hosting, budget and launch schedule.
 
 ## Project record
 
-Ask Nishant before downloading or installing new software or dependencies. Keep [ThakurNishantSInha/my-portfolio](https://github.com/ThakurNishantSInha/my-portfolio) private. Version the code, approved assets, content, decisions and handoff together. Keep credentials and private source documents out of commits. Update this brief when direction changes and the handoff after each milestone. The [motion toolkit](MOTION_TOOLKIT.md) is a reference for future work. Creator MCP was used successfully in revision 03. The current prototype runs independently of that connection.
+Keep [ThakurNishantSInha/my-portfolio](https://github.com/ThakurNishantSInha/my-portfolio) private. Ask before downloading or installing software or dependencies. No public release or deployment is authorised. Version code, approved assets, content and decisions together. Update this brief when direction changes and the handoff after each milestone. Keep credentials and private source material outside version control. Creator MCP was used for the historical revision 03 eye asset. No connection is needed to run the prototype.
