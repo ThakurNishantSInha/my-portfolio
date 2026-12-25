@@ -65,7 +65,7 @@
       .hero p{animation-delay:var(--step)}
       .hero figure{animation-delay:calc(2 * var(--step))}
       .contact-draft:not([hidden]){animation-duration:260ms}
-      :is(.header nav a,.button,.next,.next span,.hover-fill:before,.hover-fill .hover-original,.hover-fill .hover-replacement,.hover-fill .hover-arrow,.text-button,.close,#dismiss,.principle,.principle span,.return,.timeline a,.timeline a:before,.project-image .hover-label,.need-options button,.need-options button:before){
+      :is(.header nav a,.button,.next,.next span,.text-button,.close,#dismiss,.principle,.principle span,.return,.timeline a,.timeline a:before,.project-image .hover-label,.need-options button,.need-options button:before){
         transition-property:color,background-color,border-color,text-decoration-color,transform,opacity;
         transition-duration:var(--quick);transition-timing-function:var(--ease)
       }
@@ -122,12 +122,25 @@
     .need-options button:before{content:"";width:.42em;height:.42em;flex:none;border-radius:100%;border:1px solid;box-sizing:border-box}
     .need-options button[aria-pressed=true]:before{background:currentColor}
     .next{width:auto;height:auto;display:flex;align-items:center;gap:32px;padding:14px 24px;border-radius:40px;margin-top:clamp(38px,6svh,78px);font-size:16px;background:var(--ink);color:white}
-    .next .hover-arrow{font-size:24px;line-height:1}
+    .next:not(.hover-fill) span{font-size:24px;line-height:1}
     .next:disabled{opacity:.68}
-    .hover-fill{position:relative;isolation:isolate;overflow:hidden}
-    .hover-fill::before{content:"";position:absolute;z-index:0;left:18px;top:50%;width:10px;height:10px;border-radius:50%;background:var(--paper);transform:translateY(-50%) scale(0);transform-origin:center;pointer-events:none}
-    .hover-fill .hover-original,.hover-fill .hover-replacement{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;gap:.55em;white-space:nowrap}
-    .hover-fill .hover-replacement{position:absolute;inset:0;color:var(--ink);opacity:0;transform:translateX(14px);pointer-events:none}
+    /* Magic UI Interactive Hover Button behavior in plain HTML and CSS. */
+    .hover-fill{position:relative;isolation:isolate;overflow:hidden;--dot-inset:19px}
+    .next.hover-fill{--dot-inset:24px}
+    .hover-fill::before{
+      content:"";position:absolute;left:var(--dot-inset);top:50%;
+      width:8px;height:8px;border-radius:50%;background:var(--paper);
+      transform:translateY(-50%) scale(var(--dot-scale,1));pointer-events:none
+    }
+    .hover-original{
+      position:relative;padding-inline-start:16px;
+      opacity:var(--rest-opacity,1);transform:translateX(var(--rest-offset,0px))
+    }
+    .hover-replacement{
+      position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+      gap:8px;color:var(--ink);white-space:nowrap;pointer-events:none;
+      opacity:var(--reveal-opacity,0);transform:translateX(var(--reveal-offset,48px))
+    }
     .skills{display:grid;grid-template-columns:1fr 1.65fr;align-items:center;gap:6%;padding-block:clamp(36px,5vw,76px);border-top:1px solid var(--line)}
     .skills ul,.socials{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:9px}
     .skills li{padding:7px 15px;font-size:13px;border-radius:40px;border:1px solid var(--line);background:var(--soft)}
@@ -158,14 +171,20 @@
     }
     @media(prefers-reduced-motion:no-preference){
       .need-options button[aria-pressed=true]:before{transform:scale(1.14)}
-      .next:not(:disabled,[aria-disabled=true]):is(:hover,:focus-visible) .hover-arrow{transform:translateX(3px)}
-      .hover-fill:not(:disabled,[aria-disabled=true]):focus-visible::before{transform:translateY(-50%) scale(36)}
-      .hover-fill:not(:disabled,[aria-disabled=true]):focus-visible .hover-original{opacity:0;transform:translateX(12px)}
-      .hover-fill:not(:disabled,[aria-disabled=true]):focus-visible .hover-replacement{opacity:1;transform:translateX(0)}
+      .next:not(.hover-fill,:disabled,[aria-disabled=true]):is(:hover,:focus-visible) span{transform:translateX(3px)}
+      .hover-fill::before{transition:transform 300ms ease}
+      .hover-fill .hover-original,.hover-fill .hover-replacement{
+        transition:transform 300ms ease,opacity 300ms ease
+      }
+      .hover-fill:enabled:focus-visible{
+        --dot-scale:100.8;--rest-opacity:0;--rest-offset:48px;
+        --reveal-opacity:1;--reveal-offset:0px
+      }
       @media(hover:hover) and (pointer:fine){
-        .hover-fill:not(:disabled,[aria-disabled=true]):hover::before{transform:translateY(-50%) scale(36)}
-        .hover-fill:not(:disabled,[aria-disabled=true]):hover .hover-original{opacity:0;transform:translateX(12px)}
-        .hover-fill:not(:disabled,[aria-disabled=true]):hover .hover-replacement{opacity:1;transform:translateX(0)}
+        .hover-fill:enabled:hover{
+          --dot-scale:100.8;--rest-opacity:0;--rest-offset:48px;
+          --reveal-opacity:1;--reveal-offset:0px
+        }
       }
       @media(hover:hover){.need-options button:hover{transform:translateX(3px)}}
       .contact.seen .invite,.contact.seen .need-options button,.contact.seen #need-next{animation:arrive var(--reveal) var(--ease) backwards}
@@ -262,7 +281,7 @@
               <button aria-pressed="false">a prototype for my product</button>
               <button aria-pressed="false">a short film or animation</button>
             </div>
-            <button class="next hover-fill" id="need-next" aria-controls="contact-draft" disabled><span class="hover-original">Next <span class="hover-arrow" aria-hidden="true">→</span></span><span class="hover-replacement" aria-hidden="true">Next <span class="hover-arrow">→</span></span></button>
+            <button class="next hover-fill" id="need-next" aria-controls="contact-draft" disabled><span class="hover-original">Next</span><span class="hover-replacement" aria-hidden="true">Next <span class="hover-arrow">→</span></span></button>
           </div>
           <div class="contact-draft" id="contact-draft" hidden>
             <div class="selection"><strong id="draft-context"></strong><button class="text-button" id="change-need">← Back</button></div>
@@ -289,7 +308,7 @@
     <header class="drawer-head"><div><div class="eyebrow" id="counter"></div><h2 id="drawer-title"></h2></div><button autofocus aria-label="Close process" id="dismiss">Close ×</button><div id="reading"></div></header>
     <ol id="journey"></ol>
   </dialog>
-  <dialog id="overview" aria-labelledby="overview-title"><div class="modal-top"><span class="eyebrow">Project / Quick overview</span><button class="close" id="close-overview" aria-label="Close overview">Close ×</button></div><div class="modal-body"><div class="eyebrow" id="overview-number"></div><h2 id="overview-title">Lorem ipsum dolor.</h2><div class="placeholder"><span>Project image</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><div class="modal-columns"><div><h3>The perspective</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p></div><div><h3>What was made</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p></div></div><button class="button dark hover-fill" id="modal-process"><span class="hover-original">Show process <span class="hover-arrow" aria-hidden="true">↗</span></span><span class="hover-replacement" aria-hidden="true">Show process <span class="hover-arrow">↗</span></span></button></div></dialog>
+  <dialog id="overview" aria-labelledby="overview-title"><div class="modal-top"><span class="eyebrow">Project / Quick overview</span><button class="close" id="close-overview" aria-label="Close overview">Close ×</button></div><div class="modal-body"><div class="eyebrow" id="overview-number"></div><h2 id="overview-title">Lorem ipsum dolor.</h2><div class="placeholder"><span>Project image</span></div><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p><div class="modal-columns"><div><h3>The perspective</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor in reprehenderit.</p></div><div><h3>What was made</h3><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt.</p></div></div><button class="button dark hover-fill" id="modal-process"><span class="hover-original">Show process</span><span class="hover-replacement" aria-hidden="true">Show process <span class="hover-arrow">→</span></span></button></div></dialog>
   <script>
     'use strict';
     const projects = document.querySelector('#projects');
@@ -307,7 +326,7 @@
         <div class="project-top"><span class="project-num">${index} / ${story.name}</span><span class="project-meta">${story.format}</span></div>
         <div class="project-layout"><button class="placeholder project-image" data-overview="${number}" aria-label="Open quick overview for ${story.name}"><span>${story.name} / image</span><span class="hover-label">Quick overview ↗</span></button>
         <div class="project-copy"><div class="eyebrow">${story.name}</div><h3 id="project-title-${number}">${story.title}</h3><p>${story.copy}</p><a class="return" href="#belief-${number}">↑ Belief ${index} / ${story.belief}</a>
-        <div class="actions"><button class="button hover-fill" data-process="${number}" aria-haspopup="dialog" aria-controls="drawer"><span class="hover-original">Show process <span class="hover-arrow" aria-hidden="true">↗</span></span><span class="hover-replacement" aria-hidden="true">Show process <span class="hover-arrow">↗</span></span></button><button class="text-button" data-overview="${number}">In brief ↗</button></div></div></div>
+        <div class="actions"><button class="button hover-fill" data-process="${number}" aria-haspopup="dialog" aria-controls="drawer"><span class="hover-original">Show process</span><span class="hover-replacement" aria-hidden="true">Show process <span class="hover-arrow">→</span></span></button><button class="text-button" data-overview="${number}">In brief ↗</button></div></div></div>
       </section>`);
     });
     const dialog = document.querySelector('#overview');
