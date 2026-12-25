@@ -1,6 +1,6 @@
 # Agent handoff · Wireframe 04
 
-**Resume with Wireframe 04.** Review the refined rotation and email draft with Nishant. Real skills and social links are pending. Read [PROJECT_BRIEF.md](PROJECT_BRIEF.md) and [WIREFRAME.md](WIREFRAME.md) first. For a fresh chat see [CODEX_START_PROMPT.md](CODEX_START_PROMPT.md). Keep the repository private. No publication, permission changes or deployment are authorised.
+**Resume with Wireframe 04.** Review the refined rotation, email draft and restrained hover button treatment with Nishant. Real skills and social links are pending. Read [PROJECT_BRIEF.md](PROJECT_BRIEF.md) and [WIREFRAME.md](WIREFRAME.md) first. For a fresh chat see [CODEX_START_PROMPT.md](CODEX_START_PROMPT.md). The repository is public and the homepage is deployed at https://nishantis.me/. Nishant has given a standing instruction to implement requested portfolio changes on GitHub and deploy them to the live site. Do not make or publish unrelated changes.
 
 ## Setup
 
@@ -36,6 +36,7 @@ Wireframe 04 follow-ups include compact work spacing, a responsive Work landing,
 - layout chooses the pinned or stacked presentation. updateTimeline syncs the label and cursor. rotateProjects uses scroll-based angles and staggered offsets. The active copy fades through the midpoint. In a single column the projected face dimensions are contained during turns. Leave rest dimensions, rotation angles, spacing and the desktop arrangement intact.
 - Covers and In brief open the rounded overview. Both the overview and the project offer Show process. Its native panel spans 50vw on desktop and 94vw up to 900px wide.
 - showProcess and readProgress control the native drawer and step counter. Preserve Escape, backdrop dismissal, focus restoration and the overview-to-drawer handoff.
+- In the current root `index.html`, `.hover-fill` adds the expanding-dot and incoming-label hover treatment to project Show process buttons, the overview Show process button and the contact Next button. It runs only when reduced motion is not requested, also responds to keyboard focus, and leaves native button behavior intact. This is a local, uncommitted change and is not live yet. `portfolio-wireframe.html` is not the deployed homepage and has not been updated with this treatment.
 - updateDraft encodes the need, name, email and optional message. The destination is nishantsinha2406@gmail.com. Keep the browser link inactive until required fields are valid. Never activate the mail client during automated checks. Back retains the choice and entries for the current page session.
 - Skills and Socials await supplied values. Keep all current placeholders. No external social URLs have been supplied.
 
@@ -55,4 +56,4 @@ Review the motion with Nishant. Confirm audience, personal contribution and laun
 
 Gather the portrait, covers, twelve process artifacts, captions, alt text, source credits and publication permissions. Verify individual contributions for Unplug and Veda and evidence of testing. Agree on final typography, palette, accessibility, performance, scope, production stack, hosting, domain, budget and launch schedule.
 
-Keep the repository private. When authorised, commit meaningful changes with related assets and documentation. Maintain the brief and handoff, record validation and limitations, and verify the resulting files on main.
+The repository is public and GitHub Pages serves the root `index.html` at https://nishantis.me/. Keep credentials and private material out of version control. Implement and deploy portfolio changes Nishant requests. Maintain the brief and handoff, record validation and limitations, and verify the resulting files on main.

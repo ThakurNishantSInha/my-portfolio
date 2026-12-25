@@ -5,8 +5,10 @@ Copy the block below into a new Codex chat.
 ```text
 You are continuing the development of my personal design portfolio website. This is an ongoing project.
 
-My private GitHub repository is the central source of truth:
+My GitHub repository is the central source of truth:
 https://github.com/ThakurNishantSInha/my-portfolio
+
+The repository is currently public, and GitHub Pages serves the root `index.html` at https://nishantis.me/. Keep the repository visibility as it is unless I explicitly ask to change it. My standing instruction is that portfolio changes I request should be implemented on GitHub and deployed to the live site. Do not make or publish unrelated changes.
 
 I am signed into GitHub. Access the repository and thoroughly understand the existing project before making any changes.
 
@@ -74,13 +76,13 @@ ONGOING WORKING RULES
 - Act as my collaborative design partner and developer.
 - Give honest design feedback and challenge my ideas when appropriate.
 - Explain the reasoning behind important design decisions.
-- Keep the GitHub repository private.
-- Commit all meaningful code, assets, content and documentation changes.
+- The GitHub repository is public. Keep credentials and private information out of it.
+- Implement requested portfolio changes on GitHub and deploy them to the live site. Keep meaningful code, assets, content and documentation changes together.
 - Keep PROJECT_BRIEF.md and HANDOFF.md updated after every significant milestone.
 - Distinguish approved decisions from experimental ideas.
 - Test changes visually on desktop and mobile.
 - Never commit credentials or authentication tokens.
-- Do not publish or deploy the website without my approval.
+- Do not change hosting, DNS, repository visibility or access settings without my approval.
 - Maintain enough documentation that another AI agent can continue the project without this conversation.
 
 Start by accessing the repository, understanding the project and opening the latest working preview.
