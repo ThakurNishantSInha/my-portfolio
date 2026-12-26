@@ -21,7 +21,7 @@ Read the latest versions of these files in order:
 4. POSITIONING_EXPLORATION.md
 5. PORTFOLIO_REVIEW.md
 6. MOTION_TOOLKIT.md
-7. portfolio-wireframe.html
+7. index.html, portfolio-wireframe.html and assets/unplug/
 
 Review all other relevant assets, documentation and commit history to understand how the design has evolved.
 
@@ -59,7 +59,7 @@ STEP 4 — Restore the working environment
 
 STEP 5 — Continue our collaboration
 
-We are currently reviewing Wireframe 04, particularly the scroll-driven project transitions, synchronized timeline and half-screen process sidebar.
+The current site includes the verified Unplug case study, interactive project galleries, scroll-driven capabilities, a conversation-based email draft and a browser-local guestbook. Preserve the Show process hover interaction. The remaining two case studies, social URLs and detailed experience materials are pending. Keep the two HTML files synchronized.
 
 Before making any further design or code changes, give me a concise summary of:
 - Your understanding of me as a designer.
@@ -77,7 +77,7 @@ ONGOING WORKING RULES
 - Give honest design feedback and challenge my ideas when appropriate.
 - Explain the reasoning behind important design decisions.
 - The GitHub repository is public. Keep credentials and private information out of it.
-- Implement requested portfolio changes on GitHub and deploy them to the live site. Keep meaningful code, assets, content and documentation changes together.
+- Confirm the current scope before publishing. Keep meaningful code, assets, content and documentation changes together.
 - Keep PROJECT_BRIEF.md and HANDOFF.md updated after every significant milestone.
 - Distinguish approved decisions from experimental ideas.
 - Test changes visually on desktop and mobile.
